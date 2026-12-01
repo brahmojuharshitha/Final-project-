@@ -1,0 +1,7 @@
+DATASET STATUS
+The CSV files included in this package are synthetic practice data generated for demonstrating the analysis workflow.
+They are NOT Netflix's official catalog. Do not describe the sample's counts or chart values as real Netflix findings.
+
+For an authentic project, obtain the public Netflix Movies and TV Shows dataset from:
+https://www.kaggle.com/datasets/shivamb/netflix-shows
+Then replace the sample CSV, rerun analysis.py and the notebook, and update the report with the actual results.
